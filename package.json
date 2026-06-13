@@ -1,0 +1,12 @@
+{
+  "name": "all_aboutjs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "function.js",
+  "scripts": {
+    "start": "node function.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
