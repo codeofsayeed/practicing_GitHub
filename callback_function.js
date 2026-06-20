@@ -10,10 +10,7 @@ setTimeout(sayHello, 10000);
 
 //You can also use an anonymous function directly within setTimeout() without defining it separately:
 //Anonymous function: A function that is defined without a name and is often used as an argument to another function or assigned to a variable.
-{
-  /**setTimeout(function() {
+
+setTimeout(function () {
   console.log("This message is displayed after 3 seconds.");
 }, 3000);
-*/
-}
-
